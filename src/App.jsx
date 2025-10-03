@@ -3,7 +3,7 @@ import { FaGithub, FaLinkedin, FaEnvelope, FaCode, FaCloud, FaDatabase, FaTools,
 import { IoIosArrowDown } from "react-icons/io";
 
 // Import your local images
-import ProfilePhoto from '../src/assets/profile-photo.jpg';
+import ProfilePhoto from '../src/assets/profile-photo.png';
 import TurfArenaImage from '../src/assets/turf-arena.jpg';
 import MechOnGoImage from '../src/assets/mechongo.jpg';
 import FoodSystemImage from '../src/assets/food-system.jpg';
@@ -180,7 +180,7 @@ const Portfolio = () => {
             </div>
             <div className="flex items-center gap-2 hover:text-white transition-colors">
               <FaLinkedin className="text-blue-400" />
-              <span>LinkedIn Profile</span>
+              <span>sakthivel-murugesan-3b823a378</span>
             </div>
           </div>
 
