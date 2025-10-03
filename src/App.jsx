@@ -1,3 +1,14 @@
+// [file name]: image.png
+// [file content begin]
+// SAKTHIVEL MURUGESAN
+
+// Aspiring Frontend/UI Developer |MCA Student
+
+// sakthivelmurugesan3931@gmail.com
+
+// Download Resume
+// [file content end]
+
 import React, { useState, useEffect } from "react";
 import { FaGithub, FaLinkedin, FaEnvelope, FaCode, FaCloud, FaDatabase, FaTools, FaStar, FaRocket, FaDownload, FaExternalLinkAlt } from "react-icons/fa";
 import { IoIosArrowDown } from "react-icons/io";
@@ -193,11 +204,6 @@ const Portfolio = () => {
               <FaDownload />
               Download Resume
             </button>
-          </div>
-
-          {/* Scroll Indicator */}
-          <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-            <IoIosArrowDown className="text-2xl text-white opacity-50" />
           </div>
         </div>
       </header>
