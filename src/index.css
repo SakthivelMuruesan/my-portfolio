@@ -35,3 +35,6 @@
 .portfolio-container {
   position: relative;
 }
+html {
+  scroll-behavior: smooth;
+}
